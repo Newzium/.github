@@ -1,26 +1,30 @@
 # নিউজিয়াম · Newzium
 
-**বাংলাদেশের সংবাদপত্রের ডিজিটাল দলিলঘর।** প্রধান পত্রিকাগুলো কোন দিন কী ছেপেছিল, প্রায় ৩০ লাখ খবরের শিরোনাম
+**বাংলাদেশের সংবাদপত্রের ডিজিটাল দলিলঘর।** প্রধান পত্রিকাগুলো কোন দিন কী ছেপেছিল, প্রায় ৬২ লাখ খবরের শিরোনাম
 এক জায়গায় খুঁজুন, আর মূল খবর পড়ুন পত্রিকার নিজের সাইটে। বিনামূল্যে, কোনো নিবন্ধন লাগে না।
 
-**Newzium is a free, searchable record of what Bangladesh's newspapers published each day.** Search nearly
-3 million headlines across Prothom Alo, The Daily Star, Samakal, Dhaka Tribune and more, open any date to see
+**Newzium is a free, searchable record of what Bangladesh's newspapers published each day.** Search over
+6 million headlines from 10 news outlets, including Prothom Alo, The Daily Star, Ittefaq and bdnews24, open any date to see
 what every paper printed, and read every story on the paper's own site.
 
-🔎 **[newzium.com](https://newzium.com)** · [About](https://newzium.com/about) · [For publishers](https://newzium.com/bot)
+🔎 **[newzium.com](https://newzium.com)** · [About](https://newzium.com/about)
 
 ## Coverage
 
-Each paper goes back as far as its digital archive allows. Older years are still being added.
+Each paper goes back as far as its digital archive allows.
 The live, always-current table is on [newzium.com/about](https://newzium.com/about).
 
 | Paper | From | Language |
 |---|---|---|
+| The Daily Star | 1997 | English |
+| বিডিনিউজ২৪ (bdnews24 Bangla) | 2005 | Bangla |
+| bdnews24.com | 2005 | English |
 | প্রথম আলো (Prothom Alo) | 2010 | Bangla |
-| The Daily Star | 2014, being extended back to 1997 | English |
-| সমকাল (Samakal) | 2020 | Bangla |
+| ইত্তেফাক (The Daily Ittefaq) | 2012 | Bangla |
+| Dhaka Tribune | 2013 | English |
+| চ্যানেল আই অনলাইন (Channel i Online) | 2015 | Bangla |
 | News24 | 2017 | Bangla |
-| ঢাকা ট্রিবিউন (Dhaka Tribune) | 2023, being extended back to 2013 | English |
+| সমকাল (Samakal) | 2020 to November 2026 | Bangla |
 | আমার দেশ (Amar Desh) | December 2024 | Bangla |
 
 ## How it works
@@ -35,10 +39,6 @@ The live, always-current table is on [newzium.com/about](https://newzium.com/abo
   paper, section and date range. Any day's edition opens at `newzium.com/?day=YYYY-MM-DD`.
 
 ## For publishers
-
-Our crawler, **NewziumBot**, reads public sitemaps and pages at no more than 3 requests per second per site,
-backs off on errors, stops on a block, and checks `robots.txt` before every run. Disallow `NewziumBot` to keep
-us out. Details: [newzium.com/bot](https://newzium.com/bot).
 
 Questions, corrections, takedown requests or a feed arrangement: **muntaseer@newzium.com**.
 We honour takedown requests promptly.
